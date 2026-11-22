@@ -113,7 +113,7 @@ class AtufaKhan:
   </tr>
   <tr>
     <td><b>Product Apps</b></td>
-    <td>Flutter/Dart workflows, real-time communication SDKs, and product analytics.</td>
+    <td>Flutter/Dart workflows, real-time communication SDKs, and product analytics</td>
   </tr>
 </table>
 
