@@ -25,7 +25,7 @@ class AtufaKhan:
     def __init__(self):
         self.role = "AI & ML Engineer"
         self.degree = "B.Tech CS - AI & ML"
-        self.cgpa = 9
+        self.cgpa = 9.1
         self.focus = [
             "Machine Learning",
             "Data Science",
