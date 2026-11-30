@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="./assets/cat-stars-banner.svg" width="100%" alt="black cats and stars" />
+<img src="./assets/cat-stars-banner.svg" width="100%" alt="black cats and stars." />
 
 <br/><br/>
 
