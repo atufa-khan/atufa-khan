@@ -29,7 +29,7 @@ class AtufaKhan:
         self.focus = [
             "Machine Learning",
             "Data Science",
-            "NLP",
+            "NLP.",
             "RAG Systems",
             "Computer Vision",
             "Flutter Product Engineering",
