@@ -38,7 +38,7 @@ class AtufaKhan:
         self.company_work = "Crink App - Flutter, LiveKit, analytics"
 
     def build(self):
-        return "clean data, sharp models, confident insights."
+        return "clean data, sharp models, confident insights.."
 ```
 
 <br clear="right"/>
